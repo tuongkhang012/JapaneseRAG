@@ -1,0 +1,446 @@
+[
+  {
+    "id": "TC001",
+    "category": "document_basic",
+    "question": "本資料は何に関する白書ですか。",
+    "expected_answer": "情報通信に関する白書です。",
+    "expected_answer_keywords": [
+      "情報通信",
+      "白書"
+    ],
+    "expected_pages": [
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "TC002",
+    "category": "document_basic",
+    "question": "この白書を編集した機関はどこですか。",
+    "expected_answer": "総務省です。",
+    "expected_answer_keywords": [
+      "総務省"
+    ],
+    "expected_pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "TC003",
+    "category": "document_basic",
+    "question": "白書の対象年度は何年ですか。",
+    "expected_answer": "令和5年である。",
+    "expected_answer_keywords": [
+      "令和5年"
+    ],
+    "expected_pages": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "TC004",
+    "category": "document_basic",
+    "question": "令和5年版情報通信白書はどの月に公表されたか。",
+    "expected_answer": "令和5年7月である。",
+    "expected_answer_keywords": [
+      "7月"
+    ],
+    "expected_pages": [
+      3
+    ]
+  },
+  {
+    "id": "TC005",
+    "category": "document_overview",
+    "question": "第1部の特集テーマは何ですか。",
+    "expected_answer": "新時代に求められる強靱・健全なデータ流通社会の実現に向けて。",
+    "expected_answer_keywords": [
+      "新時代",
+      "強靱",
+      "健全",
+      "データ流通社会"
+    ],
+    "expected_pages": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "TC006",
+    "category": "document_overview",
+    "question": "第2部では何を整理していますか。",
+    "expected_answer": "情報通信分野の市場の動向やデジタル活用の現状を概観し、情報通信政策の現状と課題、今後の方向性等を整理している。",
+    "expected_answer_keywords": [
+      "市場の動向",
+      "デジタル活用",
+      "情報通信政策",
+      "今後の方向性"
+    ],
+    "expected_pages": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "TC007",
+    "category": "document_overview",
+    "question": "総務省は本白書の分析結果を踏まえて何の実現を目指しているか。",
+    "expected_answer": "強靱かつ健全なデータ流通社会の実現を目指している。",
+    "expected_answer_keywords": [
+      "強靱",
+      "健全",
+      "データ流通社会"
+    ],
+    "expected_pages": [
+      3
+    ]
+  },
+  {
+    "id": "TC008",
+    "category": "infra",
+    "question": "固定通信でFTTHサービスが開始されたのは何年ですか。",
+    "expected_answer": "2001年である。",
+    "expected_answer_keywords": [
+      "2001年"
+    ],
+    "expected_pages": [
+      5,
+      26
+    ]
+  },
+  {
+    "id": "TC009",
+    "category": "infra",
+    "question": "FTTHがDSLを総契約数で抜いたのは何年ですか。",
+    "expected_answer": "2008年である。",
+    "expected_answer_keywords": [
+      "2008年"
+    ],
+    "expected_pages": [
+      5,
+      26
+    ]
+  },
+  {
+    "id": "TC010",
+    "category": "infra",
+    "question": "第5世代移動通信システム（5G）の商用サービスはいつ開始されたか。",
+    "expected_answer": "2020年3月に開始された。",
+    "expected_answer_keywords": [
+      "2020年",
+      "3月"
+    ],
+    "expected_pages": [
+      28
+    ]
+  },
+  {
+    "id": "TC011",
+    "category": "web_evolution",
+    "question": "Web1.0はどのような情報流通が中心の時期か。",
+    "expected_answer": "ホームページの閲覧や電子メールなど、片方向の情報・データの流通が中心の時期である。",
+    "expected_answer_keywords": [
+      "片方向",
+      "ホームページ",
+      "電子メール"
+    ],
+    "expected_pages": [
+      5,
+      29,
+      30
+    ]
+  },
+  {
+    "id": "TC012",
+    "category": "web_evolution",
+    "question": "Web2.0ではどのような変化が起きたか。",
+    "expected_answer": "SNSや動画サイトの普及により、利用者自身も情報発信を担い、不特定多数の間で双方向の情報共有が進んだ。",
+    "expected_answer_keywords": [
+      "SNS",
+      "双方向",
+      "情報発信",
+      "情報共有"
+    ],
+    "expected_pages": [
+      5,
+      29,
+      30
+    ]
+  },
+  {
+    "id": "TC013",
+    "category": "data_utilization",
+    "question": "日本企業のパーソナルデータ活用状況は諸外国と比べてどうか。",
+    "expected_answer": "日本企業の活用状況は諸外国と比べて低い。",
+    "expected_answer_keywords": [
+      "諸外国",
+      "低い"
+    ],
+    "expected_pages": [
+      6,
+      33
+    ]
+  },
+  {
+    "id": "TC014",
+    "category": "data_utilization",
+    "question": "日本企業がパーソナルデータ活用の課題として多く挙げたものは何か。",
+    "expected_answer": "データの利活用方法の欠如・費用対効果の不明瞭さと、データを取り扱う人材の不足である。",
+    "expected_answer_keywords": [
+      "利活用方法の欠如",
+      "費用対効果",
+      "人材の不足"
+    ],
+    "expected_pages": [
+      33,
+      34
+    ]
+  },
+  {
+    "id": "TC015",
+    "category": "consumer_awareness",
+    "question": "消費者がパーソナルデータ提供に抵抗を感じる理由として、4カ国で最も高かったのは何か。",
+    "expected_answer": "意図せぬ情報流出や、その情報が望まない形で利用されることへの懸念である。",
+    "expected_answer_keywords": [
+      "情報流出",
+      "望まない形で利用"
+    ],
+    "expected_pages": [
+      34,
+      35
+    ]
+  },
+  {
+    "id": "TC016",
+    "category": "platforms",
+    "question": "プラットフォーマーの提供するサービスは何に貢献しているか。",
+    "expected_answer": "我々の生活の利便性向上に貢献している。",
+    "expected_answer_keywords": [
+      "生活",
+      "利便性向上"
+    ],
+    "expected_pages": [
+      7,
+      8,
+      41
+    ]
+  },
+  {
+    "id": "TC017",
+    "category": "platforms",
+    "question": "日本のユーザーがプラットフォーマーにパーソナルデータを提供する際に重視する点は何か。",
+    "expected_answer": "十分なセキュリティの担保、データの利用目的、適切なデータの取扱い方法である。",
+    "expected_answer_keywords": [
+      "十分なセキュリティ",
+      "利用目的",
+      "適切なデータの取扱い方法"
+    ],
+    "expected_pages": [
+      8
+    ]
+  },
+  {
+    "id": "TC018",
+    "category": "misinformation",
+    "question": "SNS等で生じやすい「情報の偏り」の例を2つ挙げてください。",
+    "expected_answer": "エコーチェンバーとフィルターバブルである。",
+    "expected_answer_keywords": [
+      "エコーチェンバー",
+      "フィルターバブル"
+    ],
+    "expected_pages": [
+      9
+    ]
+  },
+  {
+    "id": "TC019",
+    "category": "misinformation",
+    "question": "AI・ディープフェイクの普及により懸念されていることは何か。",
+    "expected_answer": "偽画像・動画の拡散が加速するおそれがある。",
+    "expected_answer_keywords": [
+      "偽画像",
+      "動画",
+      "拡散"
+    ],
+    "expected_pages": [
+      9
+    ]
+  },
+  {
+    "id": "TC020",
+    "category": "misinformation",
+    "question": "日本ではファクトチェック等の偽・誤情報に関連した取組の認知度は他国と比べてどうか。",
+    "expected_answer": "他国と比較すると低い。",
+    "expected_answer_keywords": [
+      "他国",
+      "低い"
+    ],
+    "expected_pages": [
+      10
+    ]
+  },
+  {
+    "id": "TC021",
+    "category": "new_trends",
+    "question": "ブロックチェーンを活用したデータ流通・分散管理をベースとする新たな潮流は何ですか。",
+    "expected_answer": "Web3である。",
+    "expected_answer_keywords": [
+      "Web3"
+    ],
+    "expected_pages": [
+      11
+    ]
+  },
+  {
+    "id": "TC022",
+    "category": "new_trends",
+    "question": "生成AIの例として本文で挙げられている対話型言語モデルは何ですか。",
+    "expected_answer": "ChatGPTである。",
+    "expected_answer_keywords": [
+      "ChatGPT"
+    ],
+    "expected_pages": [
+      11,
+      12
+    ]
+  },
+  {
+    "id": "TC023",
+    "category": "new_trends",
+    "question": "豊かなデータ流通社会の実現に向けて、超高速・超大容量・超低遅延のデータ流通を可能にするものは何か。",
+    "expected_answer": "Beyond 5G（6G）である。",
+    "expected_answer_keywords": [
+      "Beyond 5G",
+      "6G"
+    ],
+    "expected_pages": [
+      12
+    ]
+  },
+  {
+    "id": "TC024",
+    "category": "market",
+    "question": "2022年のICT市場規模（支出額）はいくらか。",
+    "expected_answer": "27.2兆円である。",
+    "expected_answer_keywords": [
+      "27.2兆円"
+    ],
+    "expected_pages": [
+      13
+    ]
+  },
+  {
+    "id": "TC025",
+    "category": "policy",
+    "question": "『デジタル田園都市国家インフラ整備計画』における光ファイバ世帯カバー率の目標は2027年度末までに何％か。",
+    "expected_answer": "99.9%である。",
+    "expected_answer_keywords": [
+      "99.9%"
+    ],
+    "expected_pages": [
+      14
+    ]
+  },
+  {
+    "id": "TC026",
+    "category": "policy",
+    "question": "同計画における5G人口カバー率の目標は2025年度末までに全国何％か。",
+    "expected_answer": "全国97%である。",
+    "expected_answer_keywords": [
+      "97%"
+    ],
+    "expected_pages": [
+      14
+    ]
+  },
+  {
+    "id": "TC027",
+    "category": "policy",
+    "question": "サイバーセキュリティ人材育成の取組として、NICTの何を通じて推進しているか。",
+    "expected_answer": "ナショナルサイバートレーニングセンターを通じて推進している。",
+    "expected_answer_keywords": [
+      "ナショナルサイバートレーニングセンター",
+      "CYDER"
+    ],
+    "expected_pages": [
+      15
+    ]
+  },
+  {
+    "id": "TC028",
+    "category": "policy",
+    "question": "2030年頃を見据えた情報通信政策の最終答申はいつ取りまとめ・公表されたか。",
+    "expected_answer": "2023年6月である。",
+    "expected_answer_keywords": [
+      "2023年",
+      "6月"
+    ],
+    "expected_pages": [
+      14,
+      189
+    ]
+  },
+  {
+    "id": "TC029",
+    "category": "data_flow",
+    "question": "2021年の越境データ流通量は何Tbpsか。",
+    "expected_answer": "785.6Tbpsである。",
+    "expected_answer_keywords": [
+      "785.6",
+      "Tbps"
+    ],
+    "expected_pages": [
+      32
+    ]
+  },
+  {
+    "id": "TC030",
+    "category": "gaiyou",
+    "question": "白書は主にどの分野の分析を行っていますか。",
+    "expected_answer": "情報通信分野（ICT、デジタル社会など）",
+    "expected_answer_keywords": [
+      "情報通信",
+      "分野",
+      "ICT",
+      "デジタル社会"
+    ],
+    "expected_pages": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "TC031",
+    "category": "data_flow",
+    "question": "2028年の世界全体におけるモバイル端末経由のデータトラヒックは約何エクサバイト/月と予測されているか。",
+    "expected_answer": "約325エクサバイト/月である。",
+    "expected_answer_keywords": [
+      "325",
+      "エクサバイト"
+    ],
+    "expected_pages": [
+      31
+    ]
+  },
+  {
+    "id": "TC032",
+    "category": "gaiyou",
+    "question": "白書の目的の一つは何ですか。",
+    "expected_answer": "情報通信の現状を分析し、今後の方向性を示すこと。",
+    "expected_answer_keywords": [
+      "情報通信",
+      "現状",
+      "方向性",
+      "今後",
+      "分析"
+    ],
+    "expected_pages": [
+      1,
+      3
+    ]
+  }
+]

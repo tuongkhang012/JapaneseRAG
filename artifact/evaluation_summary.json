@@ -1,0 +1,86 @@
+{
+  "num_cases": 32,
+  "retrieval": {
+    "Hit@1": 0.75,
+    "Hit@3": 1.0,
+    "Hit@5": 1.0,
+    "Precision@3": 0.4948,
+    "Recall@3": 0.8646,
+    "Recall@5": 0.9062,
+    "MRR@5": 0.875,
+    "nDCG@5": 0.8456
+  },
+  "generation": {
+    "AnyKeywordHitRate": 0.8438,
+    "AllKeywordsHitRate": 0.625,
+    "KeywordCoverage": 0.725,
+    "CitationHitRate": 0.9688
+  },
+  "error_analysis": [
+    {
+      "id": "TC002",
+      "question": "この白書を編集した機関はどこですか。",
+      "error_type": "citation_miss"
+    },
+    {
+      "id": "TC006",
+      "question": "第2部では何を整理していますか。",
+      "error_type": "generation_incomplete"
+    },
+    {
+      "id": "TC010",
+      "question": "第5世代移動通信システム（5G）の商用サービスはいつ開始されたか。",
+      "error_type": "generation_incomplete"
+    },
+    {
+      "id": "TC012",
+      "question": "Web2.0ではどのような変化が起きたか。",
+      "error_type": "generation_incomplete"
+    },
+    {
+      "id": "TC013",
+      "question": "日本企業のパーソナルデータ活用状況は諸外国と比べてどうか。",
+      "error_type": "generation_incomplete"
+    },
+    {
+      "id": "TC014",
+      "question": "日本企業がパーソナルデータ活用の課題として多く挙げたものは何か。",
+      "error_type": "generation_incomplete"
+    },
+    {
+      "id": "TC015",
+      "question": "消費者がパーソナルデータ提供に抵抗を感じる理由として、4カ国で最も高かったのは何か。",
+      "error_type": "generation_incomplete"
+    },
+    {
+      "id": "TC017",
+      "question": "日本のユーザーがプラットフォーマーにパーソナルデータを提供する際に重視する点は何か。",
+      "error_type": "generation_incomplete"
+    },
+    {
+      "id": "TC019",
+      "question": "AI・ディープフェイクの普及により懸念されていることは何か。",
+      "error_type": "generation_incomplete"
+    },
+    {
+      "id": "TC027",
+      "question": "サイバーセキュリティ人材育成の取組として、NICTの何を通じて推進しているか。",
+      "error_type": "generation_incomplete"
+    },
+    {
+      "id": "TC028",
+      "question": "2030年頃を見据えた情報通信政策の最終答申はいつ取りまとめ・公表されたか。",
+      "error_type": "generation_incomplete"
+    },
+    {
+      "id": "TC030",
+      "question": "白書は主にどの分野の分析を行っていますか。",
+      "error_type": "generation_incomplete"
+    },
+    {
+      "id": "TC032",
+      "question": "白書の目的の一つは何ですか。",
+      "error_type": "generation_incomplete"
+    }
+  ]
+}

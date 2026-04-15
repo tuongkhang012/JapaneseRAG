@@ -1,0 +1,296 @@
+\documentclass[a4paper]{article}
+ \usepackage{vntex}
+\usepackage[english]{babel}
+%\usepackage[utf8]{inputenc}
+
+%\usepackage[utf8]{inputenc}
+\usepackage{a4wide,amssymb,epsfig,latexsym,array,hhline,fancyhdr}
+\usepackage[normalem]{ulem}
+%\usepackage{soul}
+
+\usepackage[makeroom]{cancel}
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage[version = 4]{mhchem}
+\usepackage{multicol,longtable,amscd}
+\usepackage{diagbox}%Make diagonal lines in tables
+\usepackage{booktabs}
+\usepackage{alltt}
+\usepackage[framemethod=tikz]{mdframed}% For highlighting paragraph backgrounds
+\usepackage{caption,subcaption}
+
+\usepackage{lastpage}
+\usepackage[lined,boxed,commentsnumbered]{algorithm2e}
+\usepackage{enumerate}
+\usepackage{color}
+\usepackage{xcolor}
+\usepackage{minted}
+\usepackage{graphicx}							% Standard graphics package
+\usepackage{array}
+\usepackage{tabularx, caption}
+\usepackage{multirow}
+\usepackage{multicol}
+\usepackage{rotating}
+\usepackage{graphics}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{epsfig}
+\usepackage{tikz}
+\usepackage[export]{adjustbox}
+\usetikzlibrary{arrows,snakes,backgrounds}
+\usepackage[unicode]{hyperref}
+\hypersetup{urlcolor=blue,linkcolor=black,citecolor=black,colorlinks=true} 
+%\usepackage{pstcol} 								% PSTricks with the standard color package
+
+\usepackage[normalem]{ulem}
+\usepackage{listings}
+\renewcommand{\lstlistingname}{Code}
+\lstdefinestyle{chstyle}{%
+backgroundcolor=\color{gray!12},
+basicstyle=\ttfamily\small,
+commentstyle=\color{green!60!black},
+keywordstyle=\color{magenta},
+captionpos=b
+}
+\lstdefinestyle{output}{%
+basicstyle=\ttfamily\footnotesize
+}
+\lstdefinestyle{config}{%
+basicstyle=\ttfamily\small
+}
+\lstdefinestyle{all}{%
+basicstyle=\ttfamily\small,
+lineskip={-1.5pt}
+}
+
+\definecolor{chartreuse(web)}{rgb}{0.5, 1.0, 0.0}
+\definecolor{ao(english)}{rgb}{0.0, 0.5, 0.0}
+\definecolor{bubblegum}{rgb}{0.99, 0.76, 0.8}
+\definecolor{cyan}{rgb}{0.0, 1.0, 1.0}
+\definecolor{eggshell}{rgb}{0.94, 0.92, 0.84}
+\definecolor{blue-violet}{rgb}{0.54, 0.17, 0.89}
+\definecolor{dkgreen}{rgb}{0,0.6,0}
+\definecolor{gray}{rgb}{0.82, 0.82, 0.82}
+\definecolor{mauve}{rgb}{0.58,0,0.82}
+\definecolor{bluegreen}{rgb}{0.05, 0.596, 0.729}
+\definecolor{black}{rgb}{0, 0, 0}
+\definecolor{red}{rgb}{1, 0, 0}
+\definecolor{wheat}{rgb}{0.245,0.222,0.179}
+\definecolor{LightGray}{gray}{0.9}
+
+\newtheorem{theorem}{{\bf Định lý}}
+\newtheorem{property}{{\bf Tính chất}}
+\newtheorem{proposition}{{\bf Mệnh đề}}
+\newtheorem{corollary}[proposition]{{\bf Hệ quả}}
+\newtheorem{lemma}[proposition]{{\bf Bổ đề}}
+\theoremstyle{definition}
+\newtheorem{exer}{Bài toán} 
+
+\def\thesislayout{	% A4: 210 × 297
+	\geometry{
+		a4paper,
+		total={160mm,240mm},  % fix over page
+		left=30mm,
+		top=30mm,
+	}
+}
+
+\thesislayout
+\onehalfspacing
+%\usepackage{fancyhdr}
+\setlength{\headheight}{40pt}
+\pagestyle{fancy}
+\fancyhead{} % clear all header fields
+\fancyhead[L]{
+
+}
+\fancyhead[R]{
+	\begin{tabular}{l}
+		\tiny \bf \\
+		\tiny \bf 
+	\end{tabular}  }
+\fancyfoot{} % clear all footer fields
+\fancyfoot[L]{\scriptsize \ttfamily RAG CHATBOT TECHNICAL TEST}
+\fancyfoot[R]{\scriptsize \ttfamily Page {\thepage}/\pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\footrulewidth}{0.3pt}
+
+\newcommand\tab[1][15pt]{\hspace*{#1}}
+
+%%%
+\setcounter{secnumdepth}{4}
+\setcounter{tocdepth}{3}
+\makeatletter
+\newcounter {subsubsubsection}[subsubsection]
+\renewcommand\thesubsubsubsection{\thesubsubsection .\@alph\c@subsubsubsection}
+\newcommand\subsubsubsection{\@startsection{subsubsubsection}{4}{\z@}%
+                                     {-3.25ex\@plus -1ex \@minus -.2ex}%
+                                     {1.5ex \@plus .2ex}%
+                                     {\normalfont\normalsize\bfseries}}
+\newcommand*\l@subsubsubsection{\@dottedtocline{3}{10.0em}{4.1em}}
+\newcommand*{\subsubsubsectionmark}[1]{}
+\makeatother
+
+\everymath{\color{black}}%make in-line maths symbols blue to read/check easily
+
+\sloppy
+\captionsetup[figure]{labelfont={small,bf},textfont={small,it},belowskip=-1pt,aboveskip=-9pt}
+%space remove between caption, figure, and text
+\captionsetup[table]{labelfont={small,bf},textfont={small,it},belowskip=-1pt,aboveskip=7pt}
+%space remove between caption, table, and text
+
+%\floatplacement{figure}{H}%forced here float placement automatically for figures
+%\floatplacement{table}{H}%forced here float placement automatically for table
+%the following settings (11 lines) are to remove white space before or after the figures and tables
+%\setcounter{topnumber}{2}
+%\setcounter{bottomnumber}{2}
+%\setcounter{totalnumber}{4}
+%\renewcommand{\topfraction}{0.85}
+%\renewcommand{\bottomfraction}{0.85}
+%\renewcommand{\textfraction}{0.15}
+%\renewcommand{\floatpagefraction}{0.8}
+%\renewcommand{\textfraction}{0.1}
+\setlength{\floatsep}{5pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{5pt plus 2pt minus 2pt}
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+
+\thesislayout
+
+\begin{document}
+
+\begin{titlepage}
+\begin{center}
+\end{center}
+
+\vspace{5cm}
+
+\begin{center}
+    \begin{tabular}{c}
+    \multicolumn{1}{l}{\textbf{{\Large TECHNICAL TEST}}}\\
+    ~~\\
+    \hline
+    \\
+    \multicolumn{1}{l}{\textbf{{\Large Assignment Report}}}\\
+    \\
+    \textbf{\LARGE RAG CHATBOT TECHNICAL TEST }\\
+    \\
+    \hline
+    \end{tabular}
+    \end{center}
+
+\vspace{13cm}
+\begin{center}
+{\footnotesize Ho Chi Minh City, March 2026}
+\end{center}
+\end{titlepage}
+
+
+%\thispagestyle{empty}
+
+\newpage
+\tableofcontents
+\newpage
+\section*{Introduction}
+\addcontentsline{toc}{section}{Introduction}
+\tab This project develops a Retrieval-Augmented Generation (RAG) chatbot for question answering over a Japanese PDF document, specifically the White Paper Information and Communications published by the Ministry of Internal Affairs and Communications. The goal is to allow users to ask questions in Japanese and receive concise answers grounded in the document, with page-based source citations. The system scope includes document preprocessing, chunking, embedding and indexing, retrieval, answer generation, lightweight conversation memory, and evaluation.
+
+\newpage
+\section{System Architecture}
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=\textwidth]{Images/sysArch.png}
+	\vspace{1cm}
+	\caption{The System Architecture}
+\end{figure}
+The system architecture consists of 2 main components: The preprocesser and the main system. The former uses PyMuPDF to read, and clean up the texts extracted from the PDF, then a chunker is deployed to convert each page into cleaner text blocks and into chunks of controlled lengths. Although the ideal chunk length is about 700 characters and with a cap of 900, Each chunk is varied to reflect different paragraph sizes and only cut short if the limit is violated. These chunks are then embedded using a multilingual model and stores in a FAISS vector index which will be used for the main system. This system takes in queries from the user, modify it whether if the question is trying to access older conversation. The retriever will use this query to do both dense search and sparse search on the database to get the desired chunks which are fused using RRF, reranked and then be filtered. These chunks will be the basis for the local LLM, combined with the prompted query to generate a fact-based Japanese response back to the user.
+\subsection{Proposal}
+\subsubsection{Chunking}
+A key architectural decision is the chunk size. The chunker uses a target size of 700 characters and a hard maximum of 900 characters, while also merging very short blocks such as headings with nearby content. This is a reasonable design for this document because a chunk of around 700 characters is usually large enough to preserve one coherent idea, paragraph group, or local subsection, but still small enough to keep retrieval precise. The 900-character cap prevents single chunks from becoming too broad, which would reduce retrieval granularity and increase prompt cost. The design is also internally consistent: the prompt builder truncates each retrieved chunk to 700 characters, so the chunking target and the prompt budget are aligned rather than conflicting. In other words, the architecture is trying to keep chunks semantically complete while avoiding oversized context windows.
+\subsubsection{FAISS - Indexing and Dense Searching}
+FAISS is used as the vector index for dense retrieval. After chunk texts are converted into embeddings, they are cast to \verb|float32| and stored in a \verb|faiss.IndexFlatIP| index. During search, the query is embedded and FAISS returns the top dense matches by inner product. Because the embeddings are normalized in the embedder, inner product behaves similarly to cosine similarity, which makes it suitable for semantic matching between a user query and chunk content. In practical terms, FAISS is the component that makes semantic search fast and scalable once all chunks have been embedded. It is therefore used both in the indexing stage, where vectors are stored, and in the dense search stage, where nearest neighbors are retrieved.
+\subsubsection{BM-25 - Sparse Searching}
+BM25-like scoring is used for sparse retrieval. In this project, the retriever builds an inverted index over tokenized chunks, records document lengths, and computes lexical scores using BM25-style term frequency and inverse document frequency weighting. The purpose of sparse retrieval is different from FAISS: instead of semantic similarity, it emphasizes exact or near-exact lexical matches. This is especially useful for document QA because many questions depend on precise surface forms such as years, acronyms, named plans, percentages, or technical terms. Dense retrieval alone can miss these exact matches, while sparse retrieval helps recover them.
+\subsubsection{RRF - Reciprocal Rank Fusion}
+The system then combines dense and sparse rankings using Reciprocal Rank Fusion, or RRF. RRF does not merge raw scores directly. Instead, it gives each retrieved chunk a fusion score based on its rank in each list, using the formula \verb|1 / (rrf_k + rank)|, and then sums contributions from dense and sparse retrieval. This is useful because dense scores and sparse scores are produced by different mechanisms and are not naturally on the same scale. RRF avoids the need for fragile score normalization and rewards chunks that are ranked highly by both retrieval methods. In this architecture, RRF is therefore the bridge that turns two different retrieval signals into one candidate list.
+\subsubsection{Reranking}
+After fusion, the system performs reranking. Reranking means rescoring the already retrieved candidate chunks using a stronger but more expensive relevance model. Here, the retriever tries to load the cross-encoder model \verb|BAAI/bge-reranker-v2-m3| and applies it to query–chunk pairs. This is different from the first retrieval step: initial retrieval is optimized for fast recall, while reranking is optimized for better ordering among a smaller set of candidates. If the cross-encoder is unavailable, the system falls back to a heuristic that combines RRF score, token overlap, exact phrase match, and a small boost for early summary pages. The role of reranking is to push the most directly answer-bearing chunk closer to the top before prompt construction.
+\subsubsection{Context Filtering}
+The last retrieval-side stage is context filtering. Even after reranking, not every high-ranked chunk should be passed to the language model. The context filter keeps only chunks that remain close to the best rerank score, have some lexical overlap with the query, do not exceed a per-page limit, are not near-duplicates, and do not push the final context above a total character budget. This should reduces redundancy, prevents over-representation from a single page, and keeps the prompt compact enough for generation. This is important because answer quality in RAG depends not only on retrieving relevant evidence, but also on passing a clean and non-repetitive context to the generator.
+
+\newpage
+\section{Processing Pipeline}
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.8\textwidth]{Images/pipeline.png}
+	\vspace{1cm}
+	\caption{The Chatbot Pipeline (Online Chat Pipeline)}
+\end{figure}
+\subsection{Offline Pipeline}
+The offline pipeline contains three main scripts. \verb|ingest.py| extracts text from every PDF page, stores both raw and normalized text, and records metadata such as page number and source file. \verb|chunk.py| then calls \verb|chunk_page()| to split each normalized page into chunks with a target size of 700 characters and a maximum size of 900 characters. After that, \verb|build_index.py| embeds all chunks with the multilingual embedding model and builds a FAISS IndexFlatIP index over normalized vectors.
+\subsection{Online Chat Pipeline}
+In the online pipeline, the user enters a question through \verb|chat.py|. If the question appears to be a short follow-up, the memory module expands the retrieval query using the previous turn. The retriever then performs dense retrieval from FAISS and sparse retrieval with a lightweight BM25-style scorer, fuses both rankings with RRF, reranks the candidates with \verb|BAAI/bge-reranker-v2-m3| when available, and applies context filtering to remove redundancy and control prompt length. The selected chunks are passed into a Japanese prompt that explicitly forbids guessing beyond the provided context. Finally, the answer is generated through a local \verb|llama3.1| endpoint and source lines are appended from the retrieved chunks.
+
+\section{Evaluation}
+The evaluation is based on a manually prepared set of 32 test cases. For each case, the pipeline retrieves evidence, builds a prompt, generates an answer, appends citations, and then computes both retrieval metrics and generation metrics. This setup is important because a RAG system can fail at multiple stages: it may retrieve the wrong evidence, generate an incomplete answer from correct evidence, or produce a correct answer with weak citation grounding.
+\subsection{Evaluation Metrics}
+\subsubsection{Retrieval}
+There are 5 metrics being used:
+\begin{itemize}
+	\item \verb|Hit@k| checks whether at least one of the top-k retrieved chunks comes from an expected page. It is useful for measuring basic retrieval success: if \verb|Hit@5| is low, the retriever is failing to bring relevant evidence into the candidate set at all. This returns as \verb|1| for having the evidence in the set, and \verb|0| for otherwise.
+	\item \verb|Precision@k| measures how many of the top-k retrieved chunks are actually relevant, so it reflects ranking cleanliness. Calculated by dividing the number of relevant documents found in top-k by \verb|k|.
+	\item \verb|Recall@k| measures how many expected pages are covered by the top-k results, which is useful when a question needs evidence from more than one page. Evaluated by dividing the number of relevant documents found in top-k by the number of relevant documents.
+	\item \verb|MRR@k|, or Mean Reciprocal Rank, rewards systems that place the first relevant result as early as possible, which matters because higher-ranked chunks are more likely to survive later filtering and influence generation.
+	$$\frac{1}{rank}$$
+	\item \verb|nDCG@k| measures ranking quality while accounting for position and de-duplicated page coverage, so it gives a more graded view than a simple hit metric.
+	$$DCG_p = \sum_{i=1}^p \frac{rel_i}{\log_2(i+1)}$$
+	$$IDCG_p = \sum_{i=1}^{|REL_p|}\frac{2^{rel_i}-1}{\log_2(i+1)}$$
+	$$nDCG_p = \frac{DCG_p}{IDCG_p}$$
+\end{itemize}
+
+\subsubsection{Generation}
+There are 4 metrics being used:
+\begin{itemize}
+	\item \verb|AnyKeywordHitRate| checks whether the generated answer contains at least one expected keyword.
+	\item \verb|AllKeywordsHitRate| checks whether all expected keywords appear, making it a stricter completeness metric.
+	\item \verb|KeywordCoverage| measures the proportion of expected keywords that appear in the answer, which is useful when answers are partially correct but incomplete.
+	\item \verb|CitationHitRate| checks whether the answer cites at least one expected page, which directly measures grounding behavior rather than wording alone.
+\end{itemize}
+\subsection{Evaluation Results}
+Across 32 test cases, the system achieved:
+\begin{table}[H]
+	\begin{center}
+		\begin{tabular}{ c c }
+			Retriever Metric & Score \\ 
+			\hline\hline
+			\verb|Hit@1| & 0.75 \\  
+			\verb|Hit@3| & 1.00 \\
+			\verb|Hit@5| & 1.00 \\
+			\verb|Precision@3| & 0.4948 \\
+			\verb|Recall@3| & 0.8646 \\
+			\verb|Recall@5| & 0.9062 \\
+			\verb|MRR@5| & 0.875 \\
+			\verb|nDCG@5| & 0.8456 \\
+		\end{tabular}
+		\caption{Retrieval Evaluation}
+	\end{center}
+\end{table}
+
+\begin{table}[H]
+	\begin{center}
+		\begin{tabular}{ c c }
+			Generator Metric & Score \\ 
+			\hline\hline
+			\verb|AnyKeywordHitRate| & 0.8432 \\  
+			\verb|AllKeywordsHitRate| & 0.625 \\
+			\verb|KeywordCoverage| & 0.725 \\
+			\verb|CitationHitRate| & 0.9688 \\
+		\end{tabular}
+		\caption{Generation Evaluation}
+	\end{center}
+\end{table}
+The error summary shows 11 failed cases, and all of them were labeled with incorrect generation, which means retrieval was generally strong but some final answers were still missing part of the expected content.
+\subsection{Error Analysis}
+Error analysis shows that the main limitation is not evidence retrieval but answer completeness and answer selection. All 11 failed cases were labeled incorrect generation, while overall retrieval remained strong (Hit@3 = 1.00, Hit@5 = 1.00). The dominant failure modes are: (1) the generated answer is partially correct but misses one expected keyword or supporting detail. This comparison suggests that the generator can handle short descriptive questions well, but sometimes compresses the answer too much and drops required terms; (2) strict keyword-based evaluation, especially for numeric expressions, may underestimate some otherwise correct answers. the system appears to understand the topic, but the generated sentence is not always explicit enough to satisfy all expected keywords; and (3) broad overview questions are more likely to produce over-specific or drifted responses. The model is more likely to drift when the question asks for a high-level summary rather than a single factual item.
+
+Overall, this error analysis suggests that future improvement should focus less on increasing raw retrieval recall and more on answer formulation after retrieval. The priority areas are better preservation of directly relevant chunks during context selection, more explicit inclusion of all required answer elements in the final generation, and stronger control for broad overview questions so that the model stays close to the expected level of abstraction.
+\end{document}

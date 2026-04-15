@@ -1,0 +1,2376 @@
+[
+  {
+    "id": "TC001",
+    "question": "本資料は何に関する白書ですか。",
+    "expected_answer_keywords": [
+      "情報通信",
+      "白書"
+    ],
+    "expected_pages": [
+      1,
+      3,
+      4
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0003_c002",
+        "page_number": 3,
+        "rrf_score": 0.03225806451612903,
+        "rerank_score": 0.29746213555336
+      },
+      {
+        "chunk_id": "p0003_c001",
+        "page_number": 3,
+        "rrf_score": 0.02862400327131466,
+        "rerank_score": 0.1569196879863739
+      },
+      {
+        "chunk_id": "p0306_c002",
+        "page_number": 306,
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": 0.09565433114767075
+      },
+      {
+        "chunk_id": "p0241_c003",
+        "page_number": 241,
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": 0.0827425867319107
+      },
+      {
+        "chunk_id": "p0259_c001",
+        "page_number": 259,
+        "rrf_score": 0.015151515151515152,
+        "rerank_score": 0.04377765953540802
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0003_c002",
+        "page_number": 3,
+        "rerank_score": 0.29746213555336
+      }
+    ],
+    "answer": "情報通信に関する白書です。\n\n出典:\n- p0003_c002, page 3",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.5,
+      "Recall@3": 0.3333333333333333,
+      "Recall@5": 0.3333333333333333,
+      "MRR@5": 1.0,
+      "nDCG@5": 0.46927872602275644
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 1.0,
+      "KeywordCoverage": 1.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": null
+  },
+  {
+    "id": "TC002",
+    "question": "この白書を編集した機関はどこですか。",
+    "expected_answer_keywords": [
+      "総務省"
+    ],
+    "expected_pages": [
+      1,
+      2
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0003_c002",
+        "page_number": 3,
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": 0.23105131089687347
+      },
+      {
+        "chunk_id": "p0002_c001",
+        "page_number": 2,
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": 0.029098382219672203
+      },
+      {
+        "chunk_id": "p0257_c003",
+        "page_number": 257,
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": 0.00704145897179842
+      },
+      {
+        "chunk_id": "p0119_c003",
+        "page_number": 119,
+        "rrf_score": 0.015625,
+        "rerank_score": 0.005623317789286375
+      },
+      {
+        "chunk_id": "p0052_c003",
+        "page_number": 52,
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": 0.004532793071120977
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0003_c002",
+        "page_number": 3,
+        "rerank_score": 0.23105131089687347
+      }
+    ],
+    "answer": "総務省です。\n\n出典:\n- p0003_c002, page 3",
+    "retrieval_metrics": {
+      "Hit@1": 0.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.3333333333333333,
+      "Recall@3": 0.5,
+      "Recall@5": 0.5,
+      "MRR@5": 0.5,
+      "nDCG@5": 0.38685280723454163
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 1.0,
+      "KeywordCoverage": 1.0,
+      "CitationHitRate": 0.0
+    },
+    "error_type": "citation_miss"
+  },
+  {
+    "id": "TC003",
+    "question": "白書の対象年度は何年ですか。",
+    "expected_answer_keywords": [
+      "令和5年"
+    ],
+    "expected_pages": [
+      1,
+      2,
+      3
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0097_c002",
+        "page_number": 97,
+        "rrf_score": 0.015151515151515152,
+        "rerank_score": 0.2944279909133911
+      },
+      {
+        "chunk_id": "p0003_c002",
+        "page_number": 3,
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": 0.24835272133350372
+      },
+      {
+        "chunk_id": "p0139_c002",
+        "page_number": 139,
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": 0.08430922776460648
+      },
+      {
+        "chunk_id": "p0167_c004",
+        "page_number": 167,
+        "rrf_score": 0.015625,
+        "rerank_score": 0.0786130353808403
+      },
+      {
+        "chunk_id": "p0001_c001",
+        "page_number": 1,
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": 0.02105511911213398
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0097_c002",
+        "page_number": 97,
+        "rerank_score": 0.2944279909133911
+      },
+      {
+        "chunk_id": "p0003_c002",
+        "page_number": 3,
+        "rerank_score": 0.24835272133350372
+      }
+    ],
+    "answer": "令和5年です。\n\n出典:\n- p0097_c002, page 97\n- p0003_c002, page 3",
+    "retrieval_metrics": {
+      "Hit@1": 0.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.3333333333333333,
+      "Recall@3": 0.3333333333333333,
+      "Recall@5": 0.6666666666666666,
+      "MRR@5": 0.5,
+      "nDCG@5": 0.4776237035032179
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 1.0,
+      "KeywordCoverage": 1.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": null
+  },
+  {
+    "id": "TC004",
+    "question": "令和5年版情報通信白書はどの月に公表されたか。",
+    "expected_answer_keywords": [
+      "7月"
+    ],
+    "expected_pages": [
+      3
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0251_c002",
+        "page_number": 251,
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": 0.9772182106971741
+      },
+      {
+        "chunk_id": "p0003_c002",
+        "page_number": 3,
+        "rrf_score": 0.031544957774465976,
+        "rerank_score": 0.9763005971908569
+      },
+      {
+        "chunk_id": "p0189_c001",
+        "page_number": 189,
+        "rrf_score": 0.02919863597612958,
+        "rerank_score": 0.8712397217750549
+      },
+      {
+        "chunk_id": "p0188_c003",
+        "page_number": 188,
+        "rrf_score": 0.015151515151515152,
+        "rerank_score": 0.8630908727645874
+      },
+      {
+        "chunk_id": "p0222_c002",
+        "page_number": 222,
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": 0.3393639624118805
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0251_c002",
+        "page_number": 251,
+        "rerank_score": 0.9772182106971741
+      },
+      {
+        "chunk_id": "p0003_c002",
+        "page_number": 3,
+        "rerank_score": 0.9763005971908569
+      },
+      {
+        "chunk_id": "p0189_c001",
+        "page_number": 189,
+        "rerank_score": 0.8712397217750549
+      },
+      {
+        "chunk_id": "p0188_c003",
+        "page_number": 188,
+        "rerank_score": 0.8630908727645874
+      }
+    ],
+    "answer": "令和5年7月\n\n出典:\n- p0251_c002, page 251\n- p0003_c002, page 3",
+    "retrieval_metrics": {
+      "Hit@1": 0.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.3333333333333333,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 0.5,
+      "nDCG@5": 0.6309297535714575
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 1.0,
+      "KeywordCoverage": 1.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": null
+  },
+  {
+    "id": "TC005",
+    "question": "第1部の特集テーマは何ですか。",
+    "expected_answer_keywords": [
+      "新時代",
+      "強靱",
+      "健全",
+      "データ流通社会"
+    ],
+    "expected_pages": [
+      3,
+      4
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0003_c001",
+        "page_number": 3,
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": 0.7822961211204529
+      },
+      {
+        "chunk_id": "p0025_c001",
+        "page_number": 25,
+        "rrf_score": 0.03131881575727918,
+        "rerank_score": 0.7791524529457092
+      },
+      {
+        "chunk_id": "p0023_c005",
+        "page_number": 23,
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": 0.0070342146791517735
+      },
+      {
+        "chunk_id": "p0022_c002",
+        "page_number": 22,
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": 0.004329748451709747
+      },
+      {
+        "chunk_id": "p0022_c003",
+        "page_number": 22,
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": 0.00415754271671176
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0003_c001",
+        "page_number": 3,
+        "rerank_score": 0.7822961211204529
+      },
+      {
+        "chunk_id": "p0025_c001",
+        "page_number": 25,
+        "rerank_score": 0.7791524529457092
+      }
+    ],
+    "answer": "「新時代に求められる強靱・健全なデータ流通社会の実現に向けて」です。\n\n出典:\n- p0003_c001, page 3\n- p0025_c001, page 25",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.3333333333333333,
+      "Recall@3": 0.5,
+      "Recall@5": 0.5,
+      "MRR@5": 1.0,
+      "nDCG@5": 0.6131471927654584
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 1.0,
+      "KeywordCoverage": 1.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": null
+  },
+  {
+    "id": "TC006",
+    "question": "第2部では何を整理していますか。",
+    "expected_answer_keywords": [
+      "市場の動向",
+      "デジタル活用",
+      "情報通信政策",
+      "今後の方向性"
+    ],
+    "expected_pages": [
+      3,
+      4
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0003_c001",
+        "page_number": 3,
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": 0.957403302192688
+      },
+      {
+        "chunk_id": "p0004_c002",
+        "page_number": 4,
+        "rrf_score": 0.029571646010002173,
+        "rerank_score": 0.6697481274604797
+      },
+      {
+        "chunk_id": "p0004_c001",
+        "page_number": 4,
+        "rrf_score": 0.02976190476190476,
+        "rerank_score": 0.15259277820587158
+      },
+      {
+        "chunk_id": "p0082_c001",
+        "page_number": 82,
+        "rrf_score": 0.026153846153846153,
+        "rerank_score": 0.12753240764141083
+      },
+      {
+        "chunk_id": "p0094_c001",
+        "page_number": 94,
+        "rrf_score": 0.015625,
+        "rerank_score": 0.10582366585731506
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0003_c001",
+        "page_number": 3,
+        "rerank_score": 0.957403302192688
+      },
+      {
+        "chunk_id": "p0004_c002",
+        "page_number": 4,
+        "rerank_score": 0.6697481274604797
+      }
+    ],
+    "answer": "情報通信分野の現状と課題です。\n\n出典:\n- p0003_c001, page 3\n- p0004_c002, page 4",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 1.0,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 1.0
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 0.0,
+      "AllKeywordsHitRate": 0.0,
+      "KeywordCoverage": 0.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": "generation_incomplete"
+  },
+  {
+    "id": "TC007",
+    "question": "総務省は本白書の分析結果を踏まえて何の実現を目指しているか。",
+    "expected_answer_keywords": [
+      "強靱",
+      "健全",
+      "データ流通社会"
+    ],
+    "expected_pages": [
+      3
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0003_c002",
+        "page_number": 3,
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 0.9997168183326721
+      },
+      {
+        "chunk_id": "p0263_c003",
+        "page_number": 263,
+        "rrf_score": 0.030834914611005692,
+        "rerank_score": 0.8130172491073608
+      },
+      {
+        "chunk_id": "p0251_c002",
+        "page_number": 251,
+        "rrf_score": 0.015151515151515152,
+        "rerank_score": 0.6908089518547058
+      },
+      {
+        "chunk_id": "p0245_c002",
+        "page_number": 245,
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": 0.5790987014770508
+      },
+      {
+        "chunk_id": "p0188_c003",
+        "page_number": 188,
+        "rrf_score": 0.03036576949620428,
+        "rerank_score": 0.46819233894348145
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0003_c002",
+        "page_number": 3,
+        "rerank_score": 0.9997168183326721
+      },
+      {
+        "chunk_id": "p0263_c003",
+        "page_number": 263,
+        "rerank_score": 0.8130172491073608
+      },
+      {
+        "chunk_id": "p0251_c002",
+        "page_number": 251,
+        "rerank_score": 0.6908089518547058
+      }
+    ],
+    "answer": "強靱かつ健全なデータ流通社会の実現です。\n\n出典:\n- p0003_c002, page 3\n- p0263_c003, page 263",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.3333333333333333,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 1.0
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 1.0,
+      "KeywordCoverage": 1.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": null
+  },
+  {
+    "id": "TC008",
+    "question": "固定通信でFTTHサービスが開始されたのは何年ですか。",
+    "expected_answer_keywords": [
+      "2001年"
+    ],
+    "expected_pages": [
+      5,
+      26
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0026_c002",
+        "page_number": 26,
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 0.9834367036819458
+      },
+      {
+        "chunk_id": "p0005_c001",
+        "page_number": 5,
+        "rrf_score": 0.03225806451612903,
+        "rerank_score": 0.9263147115707397
+      },
+      {
+        "chunk_id": "p0109_c002",
+        "page_number": 109,
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": 0.0747705027461052
+      },
+      {
+        "chunk_id": "p0027_c002",
+        "page_number": 27,
+        "rrf_score": 0.03125763125763126,
+        "rerank_score": 0.011419852264225483
+      },
+      {
+        "chunk_id": "p0113_c001",
+        "page_number": 113,
+        "rrf_score": 0.02821939586645469,
+        "rerank_score": 0.011224692687392235
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0026_c002",
+        "page_number": 26,
+        "rerank_score": 0.9834367036819458
+      },
+      {
+        "chunk_id": "p0005_c001",
+        "page_number": 5,
+        "rerank_score": 0.9263147115707397
+      }
+    ],
+    "answer": "2001年です。\n\n出典:\n- p0026_c002, page 26\n- p0005_c001, page 5",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.6666666666666666,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 1.0
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 1.0,
+      "KeywordCoverage": 1.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": null
+  },
+  {
+    "id": "TC009",
+    "question": "FTTHがDSLを総契約数で抜いたのは何年ですか。",
+    "expected_answer_keywords": [
+      "2008年"
+    ],
+    "expected_pages": [
+      5,
+      26
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0026_c002",
+        "page_number": 26,
+        "rrf_score": 0.03252247488101534,
+        "rerank_score": 0.9945482611656189
+      },
+      {
+        "chunk_id": "p0005_c001",
+        "page_number": 5,
+        "rrf_score": 0.031024531024531024,
+        "rerank_score": 0.9599872827529907
+      },
+      {
+        "chunk_id": "p0109_c002",
+        "page_number": 109,
+        "rrf_score": 0.03149801587301587,
+        "rerank_score": 0.4587329924106598
+      },
+      {
+        "chunk_id": "p0110_c001",
+        "page_number": 110,
+        "rrf_score": 0.0304147465437788,
+        "rerank_score": 0.23825743794441223
+      },
+      {
+        "chunk_id": "p0298_c002",
+        "page_number": 298,
+        "rrf_score": 0.030309988518943745,
+        "rerank_score": 0.12488376349210739
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0026_c002",
+        "page_number": 26,
+        "rerank_score": 0.9945482611656189
+      },
+      {
+        "chunk_id": "p0005_c001",
+        "page_number": 5,
+        "rerank_score": 0.9599872827529907
+      }
+    ],
+    "answer": "2008年です。\n\n出典:\n- p0026_c002, page 26\n- p0005_c001, page 5",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.6666666666666666,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 1.0
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 1.0,
+      "KeywordCoverage": 1.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": null
+  },
+  {
+    "id": "TC010",
+    "question": "第5世代移動通信システム（5G）の商用サービスはいつ開始されたか。",
+    "expected_answer_keywords": [
+      "2020年",
+      "3月"
+    ],
+    "expected_pages": [
+      28
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0028_c001",
+        "page_number": 28,
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 0.9947940707206726
+      },
+      {
+        "chunk_id": "p0260_c001",
+        "page_number": 260,
+        "rrf_score": 0.02886002886002886,
+        "rerank_score": 0.9648973345756531
+      },
+      {
+        "chunk_id": "p0027_c001",
+        "page_number": 27,
+        "rrf_score": 0.03149801587301587,
+        "rerank_score": 0.7073410749435425
+      },
+      {
+        "chunk_id": "p0027_c002",
+        "page_number": 27,
+        "rrf_score": 0.03225806451612903,
+        "rerank_score": 0.224187970161438
+      },
+      {
+        "chunk_id": "p0005_c001",
+        "page_number": 5,
+        "rrf_score": 0.029418126757516764,
+        "rerank_score": 0.16893315315246582
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0028_c001",
+        "page_number": 28,
+        "rerank_score": 0.9947940707206726
+      },
+      {
+        "chunk_id": "p0260_c001",
+        "page_number": 260,
+        "rerank_score": 0.9648973345756531
+      }
+    ],
+    "answer": "2020年3月です。\n\n出典:\n- p0028_c001, page 28\n- p0260_c001, page 260",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.3333333333333333,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 1.0
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 0.0,
+      "KeywordCoverage": 0.5,
+      "CitationHitRate": 1.0
+    },
+    "error_type": "generation_incomplete"
+  },
+  {
+    "id": "TC011",
+    "question": "Web1.0はどのような情報流通が中心の時期か。",
+    "expected_answer_keywords": [
+      "片方向",
+      "ホームページ",
+      "電子メール"
+    ],
+    "expected_pages": [
+      5,
+      29,
+      30
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0029_c002",
+        "page_number": 29,
+        "rrf_score": 0.03252247488101534,
+        "rerank_score": 0.9820466637611389
+      },
+      {
+        "chunk_id": "p0005_c001",
+        "page_number": 5,
+        "rrf_score": 0.03252247488101534,
+        "rerank_score": 0.9788259863853455
+      },
+      {
+        "chunk_id": "p0019_c001",
+        "page_number": 19,
+        "rrf_score": 0.015625,
+        "rerank_score": 0.7236626744270325
+      },
+      {
+        "chunk_id": "p0004_c001",
+        "page_number": 4,
+        "rrf_score": 0.027046783625730993,
+        "rerank_score": 0.5585828423500061
+      },
+      {
+        "chunk_id": "p0030_c001",
+        "page_number": 30,
+        "rrf_score": 0.029957522915269395,
+        "rerank_score": 0.5472642183303833
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0029_c002",
+        "page_number": 29,
+        "rerank_score": 0.9820466637611389
+      },
+      {
+        "chunk_id": "p0005_c001",
+        "page_number": 5,
+        "rerank_score": 0.9788259863853455
+      }
+    ],
+    "answer": "インターネット普及初期の頃（1990年代半ば～2000年代半ば）は「Web1.0」と称され、ホームページの閲覧、電子メールでのメッセージの送信等、片方向の情報・データの流通が中心でした。\n\n出典:\n- p0029_c002, page 29\n- p0005_c001, page 5",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.6666666666666666,
+      "Recall@3": 0.6666666666666666,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 0.9469024295259745
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 1.0,
+      "KeywordCoverage": 1.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": null
+  },
+  {
+    "id": "TC012",
+    "question": "Web2.0ではどのような変化が起きたか。",
+    "expected_answer_keywords": [
+      "SNS",
+      "双方向",
+      "情報発信",
+      "情報共有"
+    ],
+    "expected_pages": [
+      5,
+      29,
+      30
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0029_c002",
+        "page_number": 29,
+        "rrf_score": 0.03200204813108039,
+        "rerank_score": 0.8237749338150024
+      },
+      {
+        "chunk_id": "p0005_c001",
+        "page_number": 5,
+        "rrf_score": 0.029513888888888888,
+        "rerank_score": 0.7995482683181763
+      },
+      {
+        "chunk_id": "p0029_c003",
+        "page_number": 29,
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": 0.6900869011878967
+      },
+      {
+        "chunk_id": "p0030_c001",
+        "page_number": 30,
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": 0.3626828193664551
+      },
+      {
+        "chunk_id": "p0057_c002",
+        "page_number": 57,
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": 0.006546161137521267
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0029_c002",
+        "page_number": 29,
+        "rerank_score": 0.8237749338150024
+      },
+      {
+        "chunk_id": "p0005_c001",
+        "page_number": 5,
+        "rerank_score": 0.7995482683181763
+      }
+    ],
+    "answer": "2005年前後からブログやSNS、動画投稿・共有サイトなどの登場により、情報・データの「双方向化」の流れが生まれた。スマートフォンの急速な普及もあり、不特定多数の利用者の間で情報が相互に行われた。\n\n出典:\n- p0029_c002, page 29\n- p0005_c001, page 5",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 1.0,
+      "Recall@3": 0.6666666666666666,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 1.0
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 0.0,
+      "KeywordCoverage": 0.5,
+      "CitationHitRate": 1.0
+    },
+    "error_type": "generation_incomplete"
+  },
+  {
+    "id": "TC013",
+    "question": "日本企業のパーソナルデータ活用状況は諸外国と比べてどうか。",
+    "expected_answer_keywords": [
+      "諸外国",
+      "低い"
+    ],
+    "expected_pages": [
+      6,
+      33
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0006_c001",
+        "page_number": 6,
+        "rrf_score": 0.03200204813108039,
+        "rerank_score": 0.9994403719902039
+      },
+      {
+        "chunk_id": "p0033_c001",
+        "page_number": 33,
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 0.998838484287262
+      },
+      {
+        "chunk_id": "p0032_c002",
+        "page_number": 32,
+        "rrf_score": 0.031009615384615385,
+        "rerank_score": 0.9665053486824036
+      },
+      {
+        "chunk_id": "p0034_c001",
+        "page_number": 34,
+        "rrf_score": 0.03055037313432836,
+        "rerank_score": 0.9403055906295776
+      },
+      {
+        "chunk_id": "p0171_c001",
+        "page_number": 171,
+        "rrf_score": 0.029957522915269395,
+        "rerank_score": 0.8960651755332947
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0006_c001",
+        "page_number": 6,
+        "rerank_score": 0.9994403719902039
+      },
+      {
+        "chunk_id": "p0033_c001",
+        "page_number": 33,
+        "rerank_score": 0.998838484287262
+      }
+    ],
+    "answer": "提供された文書からは確認できませんでした。\n\n出典:\n- p0006_c001, page 6\n- p0033_c001, page 33",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.6666666666666666,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 1.0
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 0.0,
+      "AllKeywordsHitRate": 0.0,
+      "KeywordCoverage": 0.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": "generation_incomplete"
+  },
+  {
+    "id": "TC014",
+    "question": "日本企業がパーソナルデータ活用の課題として多く挙げたものは何か。",
+    "expected_answer_keywords": [
+      "利活用方法の欠如",
+      "費用対効果",
+      "人材の不足"
+    ],
+    "expected_pages": [
+      33,
+      34
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0006_c001",
+        "page_number": 6,
+        "rrf_score": 0.03252247488101534,
+        "rerank_score": 0.9984596967697144
+      },
+      {
+        "chunk_id": "p0033_c001",
+        "page_number": 33,
+        "rrf_score": 0.032266458495966696,
+        "rerank_score": 0.9967279434204102
+      },
+      {
+        "chunk_id": "p0034_c001",
+        "page_number": 34,
+        "rrf_score": 0.030621785881252923,
+        "rerank_score": 0.9065328240394592
+      },
+      {
+        "chunk_id": "p0035_c002",
+        "page_number": 35,
+        "rrf_score": 0.03149801587301587,
+        "rerank_score": 0.6561989784240723
+      },
+      {
+        "chunk_id": "p0032_c002",
+        "page_number": 32,
+        "rrf_score": 0.03076923076923077,
+        "rerank_score": 0.6045554280281067
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0006_c001",
+        "page_number": 6,
+        "rerank_score": 0.9984596967697144
+      },
+      {
+        "chunk_id": "p0033_c001",
+        "page_number": 33,
+        "rerank_score": 0.9967279434204102
+      }
+    ],
+    "answer": "データ管理に伴うリスクや社会的責任の大きさと、データの収集・管理に係るコストを挙げました。\n\n出典:\n- p0006_c001, page 6\n- p0033_c001, page 33",
+    "retrieval_metrics": {
+      "Hit@1": 0.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.6666666666666666,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 0.5,
+      "nDCG@5": 0.6934264036172708
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 0.0,
+      "AllKeywordsHitRate": 0.0,
+      "KeywordCoverage": 0.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": "generation_incomplete"
+  },
+  {
+    "id": "TC015",
+    "question": "消費者がパーソナルデータ提供に抵抗を感じる理由として、4カ国で最も高かったのは何か。",
+    "expected_answer_keywords": [
+      "情報流出",
+      "望まない形で利用"
+    ],
+    "expected_pages": [
+      34,
+      35
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0034_c001",
+        "page_number": 34,
+        "rrf_score": 0.0315136476426799,
+        "rerank_score": 0.9955507516860962
+      },
+      {
+        "chunk_id": "p0035_c001",
+        "page_number": 35,
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 0.920421838760376
+      },
+      {
+        "chunk_id": "p0049_c001",
+        "page_number": 49,
+        "rrf_score": 0.031024531024531024,
+        "rerank_score": 0.9132720232009888
+      },
+      {
+        "chunk_id": "p0048_c001",
+        "page_number": 48,
+        "rrf_score": 0.03125,
+        "rerank_score": 0.9084583520889282
+      },
+      {
+        "chunk_id": "p0035_c002",
+        "page_number": 35,
+        "rrf_score": 0.030834914611005692,
+        "rerank_score": 0.8053909540176392
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0034_c001",
+        "page_number": 34,
+        "rerank_score": 0.9955507516860962
+      },
+      {
+        "chunk_id": "p0035_c001",
+        "page_number": 35,
+        "rerank_score": 0.920421838760376
+      }
+    ],
+    "answer": "情報が望まない電話や訪問販売、広告などに利用されてしまうことが4カ国で最も高い割合（68.2%）で挙げられています。\n\n出典:\n- p0034_c001, page 34\n- p0035_c001, page 35",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.6666666666666666,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 1.0
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 0.0,
+      "AllKeywordsHitRate": 0.0,
+      "KeywordCoverage": 0.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": "generation_incomplete"
+  },
+  {
+    "id": "TC016",
+    "question": "プラットフォーマーの提供するサービスは何に貢献しているか。",
+    "expected_answer_keywords": [
+      "生活",
+      "利便性向上"
+    ],
+    "expected_pages": [
+      7,
+      8,
+      41
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0007_c001",
+        "page_number": 7,
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 0.9949039220809937
+      },
+      {
+        "chunk_id": "p0008_c001",
+        "page_number": 8,
+        "rrf_score": 0.031054405392392875,
+        "rerank_score": 0.9886128306388855
+      },
+      {
+        "chunk_id": "p0043_c001",
+        "page_number": 43,
+        "rrf_score": 0.03200204813108039,
+        "rerank_score": 0.9774607419967651
+      },
+      {
+        "chunk_id": "p0047_c003",
+        "page_number": 47,
+        "rrf_score": 0.030536130536130537,
+        "rerank_score": 0.9344485402107239
+      },
+      {
+        "chunk_id": "p0041_c001",
+        "page_number": 41,
+        "rrf_score": 0.029857397504456328,
+        "rerank_score": 0.7324268221855164
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0007_c001",
+        "page_number": 7,
+        "rerank_score": 0.9949039220809937
+      },
+      {
+        "chunk_id": "p0008_c001",
+        "page_number": 8,
+        "rerank_score": 0.9886128306388855
+      }
+    ],
+    "answer": "我々の生活の利便性向上に貢献しています。\n\n出典:\n- p0007_c001, page 7\n- p0008_c001, page 8",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.6666666666666666,
+      "Recall@3": 0.6666666666666666,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 0.9469024295259745
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 1.0,
+      "KeywordCoverage": 1.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": null
+  },
+  {
+    "id": "TC017",
+    "question": "日本のユーザーがプラットフォーマーにパーソナルデータを提供する際に重視する点は何か。",
+    "expected_answer_keywords": [
+      "十分なセキュリティ",
+      "利用目的",
+      "適切なデータの取扱い方法"
+    ],
+    "expected_pages": [
+      8
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0008_c001",
+        "page_number": 8,
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 0.9993857145309448
+      },
+      {
+        "chunk_id": "p0049_c001",
+        "page_number": 49,
+        "rrf_score": 0.03225806451612903,
+        "rerank_score": 0.9979972243309021
+      },
+      {
+        "chunk_id": "p0050_c001",
+        "page_number": 50,
+        "rrf_score": 0.03149801587301587,
+        "rerank_score": 0.8514556288719177
+      },
+      {
+        "chunk_id": "p0047_c003",
+        "page_number": 47,
+        "rrf_score": 0.028790389395194696,
+        "rerank_score": 0.8369191288948059
+      },
+      {
+        "chunk_id": "p0048_c001",
+        "page_number": 48,
+        "rrf_score": 0.03076923076923077,
+        "rerank_score": 0.7204422950744629
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0008_c001",
+        "page_number": 8,
+        "rerank_score": 0.9993857145309448
+      },
+      {
+        "chunk_id": "p0049_c001",
+        "page_number": 49,
+        "rerank_score": 0.9979972243309021
+      }
+    ],
+    "answer": "提供された文書によると、以下の3つが高順位で挙げられました。\n\n１. 提供先が十分なセキュリティを担保すること\n２. 提供されたデータの利用目的\n３. 適切なデータの取扱方法\n\n出典:\n- p0008_c001, page 8\n- p0049_c001, page 49",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.3333333333333333,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 1.0
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 0.0,
+      "KeywordCoverage": 0.6666666666666666,
+      "CitationHitRate": 1.0
+    },
+    "error_type": "generation_incomplete"
+  },
+  {
+    "id": "TC018",
+    "question": "SNS等で生じやすい「情報の偏り」の例を2つ挙げてください。",
+    "expected_answer_keywords": [
+      "エコーチェンバー",
+      "フィルターバブル"
+    ],
+    "expected_pages": [
+      9
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0009_c001",
+        "page_number": 9,
+        "rrf_score": 0.03252247488101534,
+        "rerank_score": 0.9729849100112915
+      },
+      {
+        "chunk_id": "p0057_c002",
+        "page_number": 57,
+        "rrf_score": 0.030679156908665108,
+        "rerank_score": 0.1473962515592575
+      },
+      {
+        "chunk_id": "p0056_c001",
+        "page_number": 56,
+        "rrf_score": 0.02946912242686891,
+        "rerank_score": 0.13349014520645142
+      },
+      {
+        "chunk_id": "p0010_c001",
+        "page_number": 10,
+        "rrf_score": 0.0293236301369863,
+        "rerank_score": 0.1227741688489914
+      },
+      {
+        "chunk_id": "p0068_c001",
+        "page_number": 68,
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": 0.06817407160997391
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0009_c001",
+        "page_number": 9,
+        "rerank_score": 0.9729849100112915
+      }
+    ],
+    "answer": "エコーチェンバーとフィルターバブルです。\n\n出典:\n- p0009_c001, page 9",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.3333333333333333,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 1.0
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 1.0,
+      "KeywordCoverage": 1.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": null
+  },
+  {
+    "id": "TC019",
+    "question": "AI・ディープフェイクの普及により懸念されていることは何か。",
+    "expected_answer_keywords": [
+      "偽画像",
+      "動画",
+      "拡散"
+    ],
+    "expected_pages": [
+      9
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0009_c001",
+        "page_number": 9,
+        "rrf_score": 0.030886196246139225,
+        "rerank_score": 0.9346420764923096
+      },
+      {
+        "chunk_id": "p0089_c001",
+        "page_number": 89,
+        "rrf_score": 0.029418126757516764,
+        "rerank_score": 0.6672471165657043
+      },
+      {
+        "chunk_id": "p0063_c002",
+        "page_number": 63,
+        "rrf_score": 0.030536130536130537,
+        "rerank_score": 0.15444855391979218
+      },
+      {
+        "chunk_id": "p0056_c002",
+        "page_number": 56,
+        "rrf_score": 0.030090497737556562,
+        "rerank_score": 0.09045306593179703
+      },
+      {
+        "chunk_id": "p0057_c001",
+        "page_number": 57,
+        "rrf_score": 0.031754032258064516,
+        "rerank_score": 0.0722983106970787
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0009_c001",
+        "page_number": 9,
+        "rerank_score": 0.9346420764923096
+      },
+      {
+        "chunk_id": "p0089_c001",
+        "page_number": 89,
+        "rerank_score": 0.6672471165657043
+      }
+    ],
+    "answer": "AIやディープフェイク技術の普及により、虚偽の文章や偽画像を誰でも容易に作成できるようになり、人の目では本物かどうか見抜くことが困難な情報に国民が日常的に触れる機会が増加し、偽・誤情報の問題が一層複雑化していくことが想定される。\n\n出典:\n- p0009_c001, page 9\n- p0089_c001, page 89",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.3333333333333333,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 1.0
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 0.0,
+      "KeywordCoverage": 0.3333333333333333,
+      "CitationHitRate": 1.0
+    },
+    "error_type": "generation_incomplete"
+  },
+  {
+    "id": "TC020",
+    "question": "日本ではファクトチェック等の偽・誤情報に関連した取組の認知度は他国と比べてどうか。",
+    "expected_answer_keywords": [
+      "他国",
+      "低い"
+    ],
+    "expected_pages": [
+      10
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0062_c001",
+        "page_number": 62,
+        "rrf_score": 0.03225806451612903,
+        "rerank_score": 0.9993442893028259
+      },
+      {
+        "chunk_id": "p0010_c001",
+        "page_number": 10,
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 0.9988443851470947
+      },
+      {
+        "chunk_id": "p0063_c002",
+        "page_number": 63,
+        "rrf_score": 0.031746031746031744,
+        "rerank_score": 0.993141233921051
+      },
+      {
+        "chunk_id": "p0063_c001",
+        "page_number": 63,
+        "rrf_score": 0.015625,
+        "rerank_score": 0.8017290234565735
+      },
+      {
+        "chunk_id": "p0296_c002",
+        "page_number": 296,
+        "rrf_score": 0.015151515151515152,
+        "rerank_score": 0.7701713442802429
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0062_c001",
+        "page_number": 62,
+        "rerank_score": 0.9993442893028259
+      },
+      {
+        "chunk_id": "p0010_c001",
+        "page_number": 10,
+        "rerank_score": 0.9988443851470947
+      }
+    ],
+    "answer": "提供された文書からは確認できませんでしたが、ファクトチェックの認知度は他国と比較すると低い状況であることが記されています。また、欧米ではファクトチェック団体の活動が進んでおり、その取り組みが多いことが書かれています。\n\n出典:\n- p0062_c001, page 62\n- p0010_c001, page 10",
+    "retrieval_metrics": {
+      "Hit@1": 0.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.3333333333333333,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 0.5,
+      "nDCG@5": 0.6309297535714575
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 1.0,
+      "KeywordCoverage": 1.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": null
+  },
+  {
+    "id": "TC021",
+    "question": "ブロックチェーンを活用したデータ流通・分散管理をベースとする新たな潮流は何ですか。",
+    "expected_answer_keywords": [
+      "Web3"
+    ],
+    "expected_pages": [
+      11
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0011_c001",
+        "page_number": 11,
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 0.9996850490570068
+      },
+      {
+        "chunk_id": "p0068_c002",
+        "page_number": 68,
+        "rrf_score": 0.031754032258064516,
+        "rerank_score": 0.9980412721633911
+      },
+      {
+        "chunk_id": "p0070_c001",
+        "page_number": 70,
+        "rrf_score": 0.030776515151515152,
+        "rerank_score": 0.9492279291152954
+      },
+      {
+        "chunk_id": "p0069_c001",
+        "page_number": 69,
+        "rrf_score": 0.03200204813108039,
+        "rerank_score": 0.9397501945495605
+      },
+      {
+        "chunk_id": "p0068_c001",
+        "page_number": 68,
+        "rrf_score": 0.03125763125763126,
+        "rerank_score": 0.8031772375106812
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0011_c001",
+        "page_number": 11,
+        "rerank_score": 0.9996850490570068
+      },
+      {
+        "chunk_id": "p0068_c002",
+        "page_number": 68,
+        "rerank_score": 0.9980412721633911
+      },
+      {
+        "chunk_id": "p0069_c001",
+        "page_number": 69,
+        "rerank_score": 0.9397501945495605
+      }
+    ],
+    "answer": "Web3です。\n\n出典:\n- p0011_c001, page 11\n- p0068_c002, page 68",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.3333333333333333,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 1.0
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 1.0,
+      "KeywordCoverage": 1.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": null
+  },
+  {
+    "id": "TC022",
+    "question": "生成AIの例として本文で挙げられている対話型言語モデルは何ですか。",
+    "expected_answer_keywords": [
+      "ChatGPT"
+    ],
+    "expected_pages": [
+      11,
+      12
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0079_c002",
+        "page_number": 79,
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 0.87736576795578
+      },
+      {
+        "chunk_id": "p0011_c001",
+        "page_number": 11,
+        "rrf_score": 0.029116045245077504,
+        "rerank_score": 0.830970048904419
+      },
+      {
+        "chunk_id": "p0143_c002",
+        "page_number": 143,
+        "rrf_score": 0.028373015873015873,
+        "rerank_score": 0.14469033479690552
+      },
+      {
+        "chunk_id": "p0257_c002",
+        "page_number": 257,
+        "rrf_score": 0.030090497737556562,
+        "rerank_score": 0.09231977164745331
+      },
+      {
+        "chunk_id": "p0080_c001",
+        "page_number": 80,
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": 0.05767575278878212
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0079_c002",
+        "page_number": 79,
+        "rerank_score": 0.87736576795578
+      },
+      {
+        "chunk_id": "p0011_c001",
+        "page_number": 11,
+        "rerank_score": 0.830970048904419
+      }
+    ],
+    "answer": "ChatGPTです。\n\n出典:\n- p0079_c002, page 79\n- p0011_c001, page 11",
+    "retrieval_metrics": {
+      "Hit@1": 0.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.3333333333333333,
+      "Recall@3": 0.5,
+      "Recall@5": 0.5,
+      "MRR@5": 0.5,
+      "nDCG@5": 0.38685280723454163
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 1.0,
+      "KeywordCoverage": 1.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": null
+  },
+  {
+    "id": "TC023",
+    "question": "豊かなデータ流通社会の実現に向けて、超高速・超大容量・超低遅延のデータ流通を可能にするものは何か。",
+    "expected_answer_keywords": [
+      "Beyond 5G",
+      "6G"
+    ],
+    "expected_pages": [
+      12
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0012_c001",
+        "page_number": 12,
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 0.9956574440002441
+      },
+      {
+        "chunk_id": "p0068_c001",
+        "page_number": 68,
+        "rrf_score": 0.03149801587301587,
+        "rerank_score": 0.9752164483070374
+      },
+      {
+        "chunk_id": "p0020_c001",
+        "page_number": 20,
+        "rrf_score": 0.030798389007344232,
+        "rerank_score": 0.9688944816589355
+      },
+      {
+        "chunk_id": "p0082_c001",
+        "page_number": 82,
+        "rrf_score": 0.03225806451612903,
+        "rerank_score": 0.9677042365074158
+      },
+      {
+        "chunk_id": "p0086_c002",
+        "page_number": 86,
+        "rrf_score": 0.029083245521601686,
+        "rerank_score": 0.9367330074310303
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0012_c001",
+        "page_number": 12,
+        "rerank_score": 0.9956574440002441
+      },
+      {
+        "chunk_id": "p0068_c001",
+        "page_number": 68,
+        "rerank_score": 0.9752164483070374
+      },
+      {
+        "chunk_id": "p0082_c001",
+        "page_number": 82,
+        "rerank_score": 0.9677042365074158
+      }
+    ],
+    "answer": "Beyond5G（6G）です。\n\n出典:\n- p0012_c001, page 12\n- p0068_c001, page 68",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.3333333333333333,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 1.0
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 1.0,
+      "KeywordCoverage": 1.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": null
+  },
+  {
+    "id": "TC024",
+    "question": "2022年のICT市場規模（支出額）はいくらか。",
+    "expected_answer_keywords": [
+      "27.2兆円"
+    ],
+    "expected_pages": [
+      13
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0013_c001",
+        "page_number": 13,
+        "rrf_score": 0.03252247488101534,
+        "rerank_score": 0.9996345043182373
+      },
+      {
+        "chunk_id": "p0095_c001",
+        "page_number": 95,
+        "rrf_score": 0.030679156908665108,
+        "rerank_score": 0.9987082481384277
+      },
+      {
+        "chunk_id": "p0135_c002",
+        "page_number": 135,
+        "rrf_score": 0.015625,
+        "rerank_score": 0.984984278678894
+      },
+      {
+        "chunk_id": "p0133_c001",
+        "page_number": 133,
+        "rrf_score": 0.015151515151515152,
+        "rerank_score": 0.983185350894928
+      },
+      {
+        "chunk_id": "p0096_c001",
+        "page_number": 96,
+        "rrf_score": 0.03057889822595705,
+        "rerank_score": 0.980409562587738
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0013_c001",
+        "page_number": 13,
+        "rerank_score": 0.9996345043182373
+      },
+      {
+        "chunk_id": "p0095_c001",
+        "page_number": 95,
+        "rerank_score": 0.9987082481384277
+      },
+      {
+        "chunk_id": "p0135_c002",
+        "page_number": 135,
+        "rerank_score": 0.984984278678894
+      }
+    ],
+    "answer": "2022年のICT市場規模は27.2兆円です。\n\n出典:\n- p0013_c001, page 13\n- p0095_c001, page 95",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.3333333333333333,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 1.0
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 1.0,
+      "KeywordCoverage": 1.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": null
+  },
+  {
+    "id": "TC025",
+    "question": "『デジタル田園都市国家インフラ整備計画』における光ファイバ世帯カバー率の目標は2027年度末までに何％か。",
+    "expected_answer_keywords": [
+      "99.9%"
+    ],
+    "expected_pages": [
+      14
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0014_c001",
+        "page_number": 14,
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 0.9996243715286255
+      },
+      {
+        "chunk_id": "p0214_c002",
+        "page_number": 214,
+        "rrf_score": 0.030776515151515152,
+        "rerank_score": 0.9995288848876953
+      },
+      {
+        "chunk_id": "p0196_c001",
+        "page_number": 196,
+        "rrf_score": 0.03200204813108039,
+        "rerank_score": 0.9987747073173523
+      },
+      {
+        "chunk_id": "p0213_c002",
+        "page_number": 213,
+        "rrf_score": 0.03200204813108039,
+        "rerank_score": 0.9661540985107422
+      },
+      {
+        "chunk_id": "p0107_c002",
+        "page_number": 107,
+        "rrf_score": 0.029631255487269532,
+        "rerank_score": 0.8985429406166077
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0014_c001",
+        "page_number": 14,
+        "rerank_score": 0.9996243715286255
+      },
+      {
+        "chunk_id": "p0214_c002",
+        "page_number": 214,
+        "rerank_score": 0.9995288848876953
+      }
+    ],
+    "answer": "99.9％です。\n\n出典:\n- p0014_c001, page 14\n- p0214_c002, page 214",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.3333333333333333,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 1.0
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 1.0,
+      "KeywordCoverage": 1.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": null
+  },
+  {
+    "id": "TC026",
+    "question": "同計画における5G人口カバー率の目標は2025年度末までに全国何％か。",
+    "expected_answer_keywords": [
+      "97%"
+    ],
+    "expected_pages": [
+      14
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0213_c002",
+        "page_number": 213,
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 0.9987088441848755
+      },
+      {
+        "chunk_id": "p0014_c001",
+        "page_number": 14,
+        "rrf_score": 0.03125763125763126,
+        "rerank_score": 0.9794822335243225
+      },
+      {
+        "chunk_id": "p0214_c002",
+        "page_number": 214,
+        "rrf_score": 0.031754032258064516,
+        "rerank_score": 0.9266059398651123
+      },
+      {
+        "chunk_id": "p0108_c002",
+        "page_number": 108,
+        "rrf_score": 0.03200204813108039,
+        "rerank_score": 0.8098688721656799
+      },
+      {
+        "chunk_id": "p0196_c001",
+        "page_number": 196,
+        "rrf_score": 0.030117753623188408,
+        "rerank_score": 0.6674978137016296
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0213_c002",
+        "page_number": 213,
+        "rerank_score": 0.9987088441848755
+      },
+      {
+        "chunk_id": "p0014_c001",
+        "page_number": 14,
+        "rerank_score": 0.9794822335243225
+      }
+    ],
+    "answer": "2025年度末までに全国97％です。\n\n出典:\n- p0213_c002, page 213\n- p0014_c001, page 14",
+    "retrieval_metrics": {
+      "Hit@1": 0.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.3333333333333333,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 0.5,
+      "nDCG@5": 0.6309297535714575
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 1.0,
+      "KeywordCoverage": 1.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": null
+  },
+  {
+    "id": "TC027",
+    "question": "サイバーセキュリティ人材育成の取組として、NICTの何を通じて推進しているか。",
+    "expected_answer_keywords": [
+      "ナショナルサイバートレーニングセンター",
+      "CYDER"
+    ],
+    "expected_pages": [
+      15
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0233_c002",
+        "page_number": 233,
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 0.9995170831680298
+      },
+      {
+        "chunk_id": "p0015_c001",
+        "page_number": 15,
+        "rrf_score": 0.03055037313432836,
+        "rerank_score": 0.9968973398208618
+      },
+      {
+        "chunk_id": "p0235_c001",
+        "page_number": 235,
+        "rrf_score": 0.03225806451612903,
+        "rerank_score": 0.9823490977287292
+      },
+      {
+        "chunk_id": "p0235_c002",
+        "page_number": 235,
+        "rrf_score": 0.02976190476190476,
+        "rerank_score": 0.9034100770950317
+      },
+      {
+        "chunk_id": "p0234_c003",
+        "page_number": 234,
+        "rrf_score": 0.031009615384615385,
+        "rerank_score": 0.7991505265235901
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0233_c002",
+        "page_number": 233,
+        "rerank_score": 0.9995170831680298
+      },
+      {
+        "chunk_id": "p0015_c001",
+        "page_number": 15,
+        "rerank_score": 0.9968973398208618
+      }
+    ],
+    "answer": "ナショナルサイバートレーニングセンターを通じて推進しています。\n\n出典:\n- p0233_c002, page 233\n- p0015_c001, page 15",
+    "retrieval_metrics": {
+      "Hit@1": 0.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.3333333333333333,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 0.5,
+      "nDCG@5": 0.6309297535714575
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 0.0,
+      "KeywordCoverage": 0.5,
+      "CitationHitRate": 1.0
+    },
+    "error_type": "generation_incomplete"
+  },
+  {
+    "id": "TC028",
+    "question": "2030年頃を見据えた情報通信政策の最終答申はいつ取りまとめ・公表されたか。",
+    "expected_answer_keywords": [
+      "2023年",
+      "6月"
+    ],
+    "expected_pages": [
+      14,
+      189
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0014_c001",
+        "page_number": 14,
+        "rrf_score": 0.030330882352941176,
+        "rerank_score": 0.9929413795471191
+      },
+      {
+        "chunk_id": "p0189_c001",
+        "page_number": 189,
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 0.9803917407989502
+      },
+      {
+        "chunk_id": "p0190_c002",
+        "page_number": 190,
+        "rrf_score": 0.030776515151515152,
+        "rerank_score": 0.9197457432746887
+      },
+      {
+        "chunk_id": "p0306_c004",
+        "page_number": 306,
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": 0.8847580552101135
+      },
+      {
+        "chunk_id": "p0192_c002",
+        "page_number": 192,
+        "rrf_score": 0.02821939586645469,
+        "rerank_score": 0.5159288048744202
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0014_c001",
+        "page_number": 14,
+        "rerank_score": 0.9929413795471191
+      },
+      {
+        "chunk_id": "p0189_c001",
+        "page_number": 189,
+        "rerank_score": 0.9803917407989502
+      }
+    ],
+    "answer": "2023年6月です。\n\n出典:\n- p0014_c001, page 14\n- p0189_c001, page 189",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.6666666666666666,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 1.0
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 0.0,
+      "KeywordCoverage": 0.5,
+      "CitationHitRate": 1.0
+    },
+    "error_type": "generation_incomplete"
+  },
+  {
+    "id": "TC029",
+    "question": "2021年の越境データ流通量は何Tbpsか。",
+    "expected_answer_keywords": [
+      "785.6",
+      "Tbps"
+    ],
+    "expected_pages": [
+      32
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0032_c001",
+        "page_number": 32,
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 0.9988872408866882
+      },
+      {
+        "chunk_id": "p0031_c001",
+        "page_number": 31,
+        "rrf_score": 0.03225806451612903,
+        "rerank_score": 0.02592487446963787
+      },
+      {
+        "chunk_id": "p0305_c002",
+        "page_number": 305,
+        "rrf_score": 0.030536130536130537,
+        "rerank_score": 0.012375721707940102
+      },
+      {
+        "chunk_id": "p0282_c002",
+        "page_number": 282,
+        "rrf_score": 0.015151515151515152,
+        "rerank_score": 0.006501660216599703
+      },
+      {
+        "chunk_id": "p0109_c002",
+        "page_number": 109,
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": 0.004670754540711641
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0032_c001",
+        "page_number": 32,
+        "rerank_score": 0.9988872408866882
+      }
+    ],
+    "answer": "785.6Tbpsです。\n\n出典:\n- p0032_c001, page 32",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.3333333333333333,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 1.0
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 1.0,
+      "KeywordCoverage": 1.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": null
+  },
+  {
+    "id": "TC030",
+    "question": "白書は主にどの分野の分析を行っていますか。",
+    "expected_answer_keywords": [
+      "情報通信",
+      "分野",
+      "ICT",
+      "デジタル社会"
+    ],
+    "expected_pages": [
+      1,
+      3
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0003_c002",
+        "page_number": 3,
+        "rrf_score": 0.031746031746031744,
+        "rerank_score": 0.11989985406398773
+      },
+      {
+        "chunk_id": "p0097_c002",
+        "page_number": 97,
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": 0.11920222640037537
+      },
+      {
+        "chunk_id": "p0003_c001",
+        "page_number": 3,
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": 0.08087361603975296
+      },
+      {
+        "chunk_id": "p0294_c001",
+        "page_number": 294,
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": 0.02973567135632038
+      },
+      {
+        "chunk_id": "p0292_c002",
+        "page_number": 292,
+        "rrf_score": 0.015625,
+        "rerank_score": 0.011429717764258385
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0003_c002",
+        "page_number": 3,
+        "rerank_score": 0.11989985406398773
+      },
+      {
+        "chunk_id": "p0097_c002",
+        "page_number": 97,
+        "rerank_score": 0.11920222640037537
+      },
+      {
+        "chunk_id": "p0003_c001",
+        "page_number": 3,
+        "rerank_score": 0.08087361603975296
+      }
+    ],
+    "answer": "第1部では、「新時代に求められる強靱・健全なデータ流通社会の実現に向けて」を特集として取り上げ、データの流通・利活用の現状と課題を分析しています。また、生成AIに関するG7閣僚会合での議論や「広島AIプロセス」などの新たな潮流についても整理しています。\n\n出典:\n- p0003_c002, page 3\n- p0097_c002, page 97",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.5,
+      "Recall@3": 0.5,
+      "Recall@5": 0.5,
+      "MRR@5": 1.0,
+      "nDCG@5": 0.6131471927654584
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 0.0,
+      "AllKeywordsHitRate": 0.0,
+      "KeywordCoverage": 0.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": "generation_incomplete"
+  },
+  {
+    "id": "TC031",
+    "question": "2028年の世界全体におけるモバイル端末経由のデータトラヒックは約何エクサバイト/月と予測されているか。",
+    "expected_answer_keywords": [
+      "325",
+      "エクサバイト"
+    ],
+    "expected_pages": [
+      31
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0031_c001",
+        "page_number": 31,
+        "rrf_score": 0.03252247488101534,
+        "rerank_score": 0.9992613196372986
+      },
+      {
+        "chunk_id": "p0031_c002",
+        "page_number": 31,
+        "rrf_score": 0.03252247488101534,
+        "rerank_score": 0.9981581568717957
+      },
+      {
+        "chunk_id": "p0032_c001",
+        "page_number": 32,
+        "rrf_score": 0.030776515151515152,
+        "rerank_score": 0.6738234758377075
+      },
+      {
+        "chunk_id": "p0296_c001",
+        "page_number": 296,
+        "rrf_score": 0.030798389007344232,
+        "rerank_score": 0.2548142969608307
+      },
+      {
+        "chunk_id": "p0041_c001",
+        "page_number": 41,
+        "rrf_score": 0.02786377708978328,
+        "rerank_score": 0.14400604367256165
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0031_c001",
+        "page_number": 31,
+        "rerank_score": 0.9992613196372986
+      },
+      {
+        "chunk_id": "p0031_c002",
+        "page_number": 31,
+        "rerank_score": 0.9981581568717957
+      }
+    ],
+    "answer": "約325エクサバイト/月です。\n\n出典:\n- p0031_c001, page 31\n- p0031_c002, page 31",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 0.5,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 1.0
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 1.0,
+      "KeywordCoverage": 1.0,
+      "CitationHitRate": 1.0
+    },
+    "error_type": null
+  },
+  {
+    "id": "TC032",
+    "question": "白書の目的の一つは何ですか。",
+    "expected_answer_keywords": [
+      "情報通信",
+      "現状",
+      "方向性",
+      "今後",
+      "分析"
+    ],
+    "expected_pages": [
+      1,
+      3
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "p0003_c002",
+        "page_number": 3,
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": 0.21908390522003174
+      },
+      {
+        "chunk_id": "p0001_c001",
+        "page_number": 1,
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": 0.07495474815368652
+      },
+      {
+        "chunk_id": "p0003_c001",
+        "page_number": 3,
+        "rrf_score": 0.027783137179239824,
+        "rerank_score": 0.025941545143723488
+      },
+      {
+        "chunk_id": "p0272_c003",
+        "page_number": 272,
+        "rrf_score": 0.015625,
+        "rerank_score": 0.015911191701889038
+      },
+      {
+        "chunk_id": "p0086_c003",
+        "page_number": 86,
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": 0.008741023950278759
+      }
+    ],
+    "selected_context": [
+      {
+        "chunk_id": "p0003_c002",
+        "page_number": 3,
+        "rerank_score": 0.21908390522003174
+      }
+    ],
+    "answer": "国民の皆様の情報通信行政へのご協力に感謝し、本白書が広く活用されるために作成されました。\n\n出典:\n- p0003_c002, page 3",
+    "retrieval_metrics": {
+      "Hit@1": 1.0,
+      "Hit@3": 1.0,
+      "Hit@5": 1.0,
+      "Precision@3": 1.0,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@5": 1.0,
+      "nDCG@5": 1.0
+    },
+    "generation_metrics": {
+      "AnyKeywordHitRate": 1.0,
+      "AllKeywordsHitRate": 0.0,
+      "KeywordCoverage": 0.2,
+      "CitationHitRate": 1.0
+    },
+    "error_type": "generation_incomplete"
+  }
+]
